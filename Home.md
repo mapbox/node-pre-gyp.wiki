@@ -1,1 +1,1 @@
-Welcome to the node-pre-gyp wiki!
+See the [page index](_pages) for all documents.
