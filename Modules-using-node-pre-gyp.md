@@ -1,5 +1,3 @@
-## Modules using `node-pre-gyp`:
-
  - [node-sqlite3](https://github.com/mapbox/node-sqlite3)
  - [node-mapnik](https://github.com/mapnik/node-mapnik)
  - [node-osmium](https://github.com/osmcode/node-osmium)
