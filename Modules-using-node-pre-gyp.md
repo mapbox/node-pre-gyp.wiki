@@ -4,4 +4,4 @@
  - [node-osrm](https://github.com/DennisOSRM/node-OSRM)
  - [node-addon-example](https://github.com/springmeyer/node-addon-example)
 
-For more examples see the [test apps](test/).
+For more examples see the [test apps](https://github.com/mapbox/node-pre-gyp/tree/master/test).
