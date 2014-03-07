@@ -1,3 +1,0 @@
-To know what node versions to use to build binaries we need to crosswalking node version to node module ABI.
-
-A crosswalk of the node version with with the `process.versions.modules` value can be found [here](https://github.com/springmeyer/node-pre-gyp/blob/master/lib/util/abi_crosswalk.json) and can be re-generated with [this script](https://github.com/springmeyer/node-pre-gyp/blob/master/scripts/abi_crosswalk.js)
