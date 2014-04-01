@@ -1,7 +1,11 @@
  - [node-sqlite3](https://github.com/mapbox/node-sqlite3)
- - [node-mapnik](https://github.com/mapnik/node-mapnik)
- - [node-osmium](https://github.com/osmcode/node-osmium)
  - [node-osrm](https://github.com/DennisOSRM/node-OSRM)
+ - [node-osmium](https://github.com/osmcode/node-osmium)
+ - [node-mapnik](https://github.com/mapnik/node-mapnik)
  - [node-addon-example](https://github.com/springmeyer/node-addon-example)
+ - [node-blend](https://github.com/mapbox/node-blend)
+ - [tilelive-s3](https://github.com/mapbox/tilelive-s3)
+ - [carmen](https://github.com/mapbox/carmen)
+ - [node-zipfile](https://github.com/mapbox/node-zipfile)
 
 For more examples see the [test apps](https://github.com/mapbox/node-pre-gyp/tree/master/test).
