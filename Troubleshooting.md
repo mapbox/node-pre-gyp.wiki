@@ -41,3 +41,38 @@ Install an extra package that fixes this problem:
 ```sh
 sudo apt-get install nodejs-legacy
 ```
+
+
+## g++: Command not found
+
+Error, when installing a module that uses node-pre-gyp, looks like:
+
+```
+CXX(target) Release/obj.target/node_sqlite3/src/database.o
+gmake: g++: Command not found
+gmake: *** [Release/obj.target/node_sqlite3/src/database.o] Error 127
+```
+
+#### Explanation
+
+You are missing a C++ compiler. If you are on a debian or other linux system this means you need to install gcc. If you are on FreeBSD or Mac OSX, then you likely want to tell node-gyp to use clang++ instead of g++.
+
+#### Solution
+
+On OS X do:
+
+```sh
+export CXX=clang++
+export CC=clang
+# then try installing again
+```
+
+On Free BSD do:
+
+```sh
+setenv CXX clang++
+setenv CC clang
+# then try installing again
+```
+
+
