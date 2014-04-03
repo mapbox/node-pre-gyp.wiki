@@ -1,11 +1,43 @@
 Common errors and their solutions
 
-# cannot run in wd
+## cannot run in wd
 
-Error looks like:
+Error, when running `npm install`, looks like:
 
 ```sh
 npm WARN cannot run in wd sqlite3@2.2.0 node-pre-gyp install --fallback-to-build (wd=/usr/home/ec2-user/node-sqlite3)
 ```
 
-This is a npm behavior (bug?) when you run as `root`. Solve this by not running as root. Or pass `--unsafe-perm` to `npm install`.
+#### Explanation
+
+This is a npm behavior (bug?) when you run as `root`.
+
+#### Solution
+
+Solve this by not running as root. Or pass `--unsafe-perm` to `npm install`.
+
+## node: No such file or directory
+
+Error, when installing a module that uses node-pre-gyp, looks like:
+
+```
+/usr/bin/env: node: No such file or directory
+npm WARN This failure might be due to the use of legacy binary "node"
+npm WARN For further explanations, please read
+/usr/share/doc/nodejs/README.Debian
+
+npm ERR! sqlite3@2.2.0 install: node-pre-gyp install --fallback-to-build
+npm ERR! sh "-c" "node-pre-gyp install --fallback-to-build" failed with 127
+```
+
+#### Explanation
+
+This is because you are running on debian and installed node via apt packages and the node binary is named `nodejs` instead of `node`. Only the latter is valid so the packaging of node is broken by default on debian systems.
+
+#### Solution
+
+Install an extra package that fixes this problem:
+
+```sh
+sudo apt-get install nodejs-legacy
+```
