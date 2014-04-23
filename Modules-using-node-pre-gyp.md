@@ -8,5 +8,7 @@
  - [tilelive-s3](https://github.com/mapbox/tilelive-s3)
  - [carmen](https://github.com/mapbox/carmen)
  - [node-zipfile](https://github.com/mapbox/node-zipfile)
+ - [node-mpg123n](https://github.com/bendi/node-mpg123n)
+ - [node-mp3info](https://github.com/bendi/node-mp3info)
 
 For more examples see the [test apps](https://github.com/mapbox/node-pre-gyp/tree/master/test).
