@@ -1,14 +1,17 @@
  - [node-serialport](https://github.com/voodootikigod/node-serialport)
- - [node-osrm](https://github.com/DennisOSRM/node-OSRM)
+ - [node-webrtc](https://github.com/js-platform/node-webrtc)
+ - [leveldown](https://www.npmjs.org/package/leveldown-prebuilt)
+ - [node-osrm](https://github.com/DennisOSRM/node-osrm)
  - [node-mapnik](https://github.com/mapnik/node-mapnik)
  - [node-sqlite3](https://github.com/mapbox/node-sqlite3)
  - [node-osmium](https://github.com/osmcode/node-osmium)
  - [node-addon-example](https://github.com/springmeyer/node-addon-example)
  - [node-blend](https://github.com/mapbox/node-blend)
  - [tilelive-s3](https://github.com/mapbox/tilelive-s3)
- - [carmen](https://github.com/mapbox/carmen)
+ - [carmen-cache](https://github.com/mapbox/carmen-cache)
  - [node-zipfile](https://github.com/mapbox/node-zipfile)
  - [node-mpg123n](https://github.com/bendi/node-mpg123n)
  - [node-mp3info](https://github.com/bendi/node-mp3info)
-
+ - [node-zopfli](https://github.com/pierreinglebert/node-zopfli)
+ 
 For more examples see the [test apps](https://github.com/mapbox/node-pre-gyp/tree/master/test).
