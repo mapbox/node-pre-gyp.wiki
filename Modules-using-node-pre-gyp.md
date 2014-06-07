@@ -4,6 +4,8 @@
  - [node-osrm](https://github.com/DennisOSRM/node-osrm)
  - [node-mapnik](https://github.com/mapnik/node-mapnik)
  - [node-sqlite3](https://github.com/mapbox/node-sqlite3)
+ - [node-srs](https://github.com/mapbox/node-srs)
+ - [node-node-gdal](https://github.com/naturalatlas/node-gdal)
  - [node-osmium](https://github.com/osmcode/node-osmium)
  - [node-addon-example](https://github.com/springmeyer/node-addon-example)
  - [node-blend](https://github.com/mapbox/node-blend)
