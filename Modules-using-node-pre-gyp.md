@@ -15,5 +15,7 @@
  - [node-mpg123n](https://github.com/bendi/node-mpg123n)
  - [node-mp3info](https://github.com/bendi/node-mp3info)
  - [node-zopfli](https://github.com/pierreinglebert/node-zopfli)
- 
+
+NPM dependents: https://www.npmjs.org/browse/depended/node-pre-gyp
+
 For more examples see the [test apps](https://github.com/mapbox/node-pre-gyp/tree/master/test).
