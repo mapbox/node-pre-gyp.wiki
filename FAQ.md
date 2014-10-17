@@ -10,7 +10,7 @@ Yes, with a few important gochas:
 
  See the [External-libraries](#External-libraries) for all the details.
 
-##### Does a binary exist for my platform and how can I manually download it
+##### Does a binary exist for a given platform and how can I manually download it?
 
 If you'd like to know if a binary exists and download it outside of an `npm install` scenario you can use `node-pre-gyp` on the command line like:
 
