@@ -73,3 +73,7 @@ But lots of questions:
  - Does it support c++11 yet?
  - Any runtime speed penalties to using it over gcc or clang?
  - Do binaries built with it require any custom libgcc or other libraries to be around?
+
+More references on linux issues:
+
+  - http://stackoverflow.com/questions/14576551/ld-so-alternatives
