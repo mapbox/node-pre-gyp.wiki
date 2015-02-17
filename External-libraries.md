@@ -51,7 +51,7 @@ Here are the options:
 
 If you build on the oldest debian/ubuntu/etc distribution you want to support - it will work on that distro and all in the future (glibc at least). For example, if you build on Ubuntu LTS they you can rest assured it should work on that LTS version from now in the future and all future Ubuntu releases that come after.
 
- - Pro: reliable method, also what Node.js core does: https://github.com/joyent/node/issues/6801
+ - Pro: reliable method, also what Node.js core does: https://github.com/joyent/node/pull/9098 | https://github.com/joyent/node/issues/6801
  - Con: Getting access to old machines. For example, [Travis is great for automating builds](https://github.com/mapbox/node-pre-gyp#travis-automation). But Travis uses Ubuntu Precise and Heroku uses Ubuntu Lucid, so your binaries will not run on Heroku or RHEL if built on Travis.
 
 #### Hack specific malloc/glibc issues as they come up
