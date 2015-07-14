@@ -66,6 +66,8 @@ As described at https://rjpower9000.wordpress.com/2012/04/09/fun-with-shared-lib
 
 Listaller is basically designed to solve this problem, as well as others.
 
+Note: now named Limba: http://people.freedesktop.org/~mak/limba/faq/#native-replace
+
  - Pro: Creates portable builds out of the box without glibc issues, just have to override the CC/CXX flags
 
 But lots of questions:
