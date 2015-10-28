@@ -15,6 +15,8 @@
  - [node-mpg123n](https://github.com/bendi/node-mpg123n)
  - [node-mp3info](https://github.com/bendi/node-mp3info)
  - [node-zopfli](https://github.com/pierreinglebert/node-zopfli)
+ - [icu-bidi](https://github.com/cscott/node-icu-bidi)
+ - [php-embed](https://github.com/cscott/node-php-embed)
 
 NPM dependents: https://www.npmjs.org/browse/depended/node-pre-gyp
 
