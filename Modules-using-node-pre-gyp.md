@@ -17,6 +17,7 @@
  - [node-zopfli](https://github.com/pierreinglebert/node-zopfli)
  - [icu-bidi](https://github.com/cscott/node-icu-bidi)
  - [php-embed](https://github.com/cscott/node-php-embed)
+ - [tulipnode](https://github.com/TulipCharts/tulipnode)
 
 NPM dependents: https://www.npmjs.org/browse/depended/node-pre-gyp
 
