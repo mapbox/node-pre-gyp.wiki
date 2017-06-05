@@ -18,6 +18,7 @@
  - [icu-bidi](https://github.com/cscott/node-icu-bidi)
  - [php-embed](https://github.com/cscott/node-php-embed)
  - [tulipnode](https://github.com/TulipCharts/tulipnode)
+ - [node-occ](https://github.com/OpenWebCAD/node-occ)
 
 NPM dependents: https://www.npmjs.org/browse/depended/node-pre-gyp
 
