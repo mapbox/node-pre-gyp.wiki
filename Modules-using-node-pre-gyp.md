@@ -19,6 +19,9 @@
  - [php-embed](https://github.com/cscott/node-php-embed)
  - [tulipnode](https://github.com/TulipCharts/tulipnode)
  - [node-occ](https://github.com/OpenWebCAD/node-occ)
+ - [vtquery](https://github.com/mapbox/vtquery)
+ - [vtvalidate](https://github.com/mapbox/vtvalidate)
+ - [vtinfo](https://github.com/mapbox/vtinfo)
 
 NPM dependents: https://www.npmjs.org/browse/depended/node-pre-gyp
 
